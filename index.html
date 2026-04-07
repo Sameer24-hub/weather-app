@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="background-layer"></div>
+  <div class="container">
+    <header class="hero">
+      <p class="tagline">Fast. Clean. Accurate.</p>
+      <h1>Weather App</h1>
+      <p class="subtitle">Get live weather updates with beautiful visuals and extra details.</p>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="city" placeholder="Enter city name" autocomplete="off">
+      <button type="button" onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="weather-info" class="weather-card hidden">
+      <div class="weather-summary">
+        <div class="weather-text">
+          <h2 id="location"></h2>
+          <p id="temperature"></p>
+          <p id="weather-description"></p>
+        </div>
+        <img id="weather-icon" class="weather-icon" alt="Weather Icon">
+      </div>
+
+      <div class="weather-details">
+        <div class="detail-card">
+          <h3>Humidity</h3>
+          <p id="humidity"></p>
+        </div>
+        <div class="detail-card">
+          <h3>Wind</h3>
+          <p id="wind-speed"></p>
+        </div>
+        <div class="detail-card">
+          <h3>Feels Like</h3>
+          <p id="feels-like"></p>
+        </div>
+        <div class="detail-card">
+          <h3>Pressure</h3>
+          <p id="pressure"></p>
+        </div>
+        <div class="detail-card">
+          <h3>Sunrise</h3>
+          <p id="sunrise"></p>
+        </div>
+        <div class="detail-card">
+          <h3>Sunset</h3>
+          <p id="sunset"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="warning-message" class="warning-message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
